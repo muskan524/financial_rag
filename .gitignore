@@ -1,0 +1,10 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.env
+chroma_db/
+faiss_index/
+*.parquet
+data/
